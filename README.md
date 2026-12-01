@@ -56,10 +56,10 @@ Dyslexia adalah gangguan belajar yang menyebabkan kesulitan membaca dan membedak
 
 Tech Stack
 Bagian ini berisi daftar teknologi yang digunakan dalam pengembangan website.
-- Frontend: HTML, CSS, JavaScript, React
+- Frontend: React, TypeScript, HTML5, CSS3
 - UI/UX Design: Figma
 - Version Control: GitHub
-- Deployment: Netlify/Vercel
+- Deployment: Netlify
 
 Referensi
 - Rustandar, A., & Widinarsih, D. (2023). Metode dan media pembelajaran untuk pendidikan inklusi bagi penyandang autis di Indonesia. Jurnal Pendidikan Kebutuhan Khusus, 7(1), 38–56. https://doi.org/10.24036/jpkk.v7i1.743
