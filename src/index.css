@@ -107,6 +107,8 @@ html:has(.app.large-text) {
   width: 245px;
   position: fixed;
   inset: 0 auto 0 0;
+  max-height: 100vh;
+  overflow-y: auto;
   background: #fcfcf8;
   border-right: 1px solid var(--line);
   padding: 28px 18px 20px;
@@ -190,6 +192,7 @@ html:has(.app.large-text) {
 }
 .sidebar-profile {
   margin-top: auto;
+  flex-shrink: 0;
   border-top: 1px solid var(--line);
   display: flex;
   width: 100%;

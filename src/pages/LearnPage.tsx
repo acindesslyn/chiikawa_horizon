@@ -154,14 +154,14 @@ export function LearnPage({
           <p className="greeting">RUANG BELAJAR SI KECIL</p>
           <h1>
             {learning === "select"
-              ? "Petualangan dimulai dari rasa ingin tahu."
+              ? "Petualangan dimulai dari rasa ingin tahu"
               : learning === "mode"
                 ? "Belajar dengan cara yang nyaman."
                 : learning === "done"
                   ? "Satu langkah hebat hari ini!"
                   : `Ayo mengenal ${currentTopic.title.toLowerCase()}.`}
           </h1>
-          <p>Tidak ada batas waktu. Kita belajar satu per satu, bersama.</p>
+          <p>Tidak ada batas waktu</p>
         </div>
         <button className="outline-button" onClick={onOpenBreak}>
           <Icon name="leaf" size={17} />

@@ -10,7 +10,7 @@ export function ContactPage({ contactSent, onSubmitContact }: ContactPageProps) 
     <>
       <div className="page-heading">
         <div>
-          <p className="greeting">SUARA ANDA BERARTI</p>
+          <p className="greeting"></p>
           <h1>Bantu kami bertumbuh lebih baik.</h1>
           <p>Bagikan ide, pengalaman, atau masukan aksesibilitas Anda.</p>
         </div>
@@ -83,7 +83,7 @@ export function ContactPage({ contactSent, onSubmitContact }: ContactPageProps) 
 
         <aside className="contact-aside">
           <Icon name="sprout" size={37} />
-          <h2>Teknologi yang lebih berempati.</h2>
+          <h2>Ruang digital yang berempati.</h2>
           <p>
             Tumbuh dibuat untuk memberi ruang belajar yang lebih tenang, inklusif, dan bermakna
             bagi setiap keluarga.
