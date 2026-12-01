@@ -47,7 +47,7 @@ export function AppModals({
           <p>
             {authStep === 0
               ? "Selamat datang di ruang yang menghargai setiap keunikan. Kenalkan diri Anda untuk mencoba pengalaman personal."
-              : "Sedikit cerita membantu kami menyapa dengan lebih hangat. Tidak perlu informasi kesehatan anak."}
+              : "Sedikit cerita membantu kami menyapa dengan lebih hangat."}
           </p>
           <div className="demo-notice">
             <Icon name="lock" size={16} />
@@ -65,7 +65,7 @@ export function AppModals({
                     autoComplete="off"
                     required
                     maxLength={30}
-                    placeholder="Contoh: Bunda Rani"
+                    placeholder="Contoh: Bunda"
                     value={draft.parent}
                     onChange={(e) => onUpdateDraft({ ...draft, parent: e.target.value })}
                   />
@@ -88,7 +88,7 @@ export function AppModals({
                     <input
                       required
                       maxLength={24}
-                      placeholder="Contoh: Nara"
+                      placeholder="Contoh: Unyu"
                       value={draft.child}
                       onChange={(e) => onUpdateDraft({ ...draft, child: e.target.value })}
                     />
@@ -146,7 +146,7 @@ export function AppModals({
       {
         key: "calm" as const,
         title: "Mode tenang",
-        desc: "Warna lembut dan suasana yang lebih teduh.",
+        desc: "Warna lembut dan lebih teduh untuk mata si kecil.",
         icon: "leaf",
       },
       {
@@ -164,7 +164,7 @@ export function AppModals({
       {
         key: "lexend" as const,
         title: "Font Lexend",
-        desc: "Pilihan huruf yang jelas dan mudah dibaca.",
+        desc: "Pilihan huruf yang jelas dan mudah dibaca (Untuk dyslexia).",
         icon: "book",
       },
       {
@@ -181,7 +181,7 @@ export function AppModals({
           <span className="large-modal-icon green">
             <Icon name="settings" size={29} />
           </span>
-          <h2>Nyaman dengan caramu.</h2>
+          <h2>Nyaman dengan caramu</h2>
           <p>Sesuaikan ruang ini dengan kebutuhan si kecil.</p>
 
           {settingItems.map((s) => (
@@ -203,7 +203,7 @@ export function AppModals({
           ))}
 
           <button className="primary-button full-width" onClick={onClose}>
-            Selesai, sudah nyaman
+            Selesai
             <Icon name="check" size={18} />
           </button>
         </div>
@@ -220,17 +220,14 @@ export function AppModals({
           <p>
             Tarik dan hembuskan napas dengan ritme yang nyaman.
             <br />
-            Tidak perlu mengikuti hitungan apa pun.
           </p>
           <div className={`breathing-circle ${prefs.reduced ? "" : "breathing"}`}>
             <Icon name="leaf" size={45} />
             <span>
-              Aku di sini.
+              Tarik napas <br />
               <br />
-              Aku boleh beristirahat.
             </span>
           </div>
-          <p>Tidak ingin latihan napas? Duduk tenang atau minum air juga boleh.</p>
           <button className="primary-button" onClick={onClose}>
             Aku siap kembali
             <Icon name="arrow" size={17} />
@@ -250,7 +247,7 @@ export function AppModals({
           <figure>
             <img src={selectedArticle.image} alt="Visual AI ibu dan anak bermain bersama" />
             <figcaption>
-              Visual ilustratif dibuat dengan AI untuk Tumbuh, bukan foto dokumentasi.
+              Visual ilustratif dibuat untuk Tumbuh, bukan foto dokumentasi.
             </figcaption>
           </figure>
         )}
